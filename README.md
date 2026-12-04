@@ -292,6 +292,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [Rin-UI](https://github.com/RinLit-233-shiroko/Rin-UI) - A Fluent Design-like UI library for Qt Quick (QML)
 * [Muse framework](https://github.com/Advanced-Effects/Muse-Qml-App-Template) - The UI components framework that MuseScore and Audacity use. Intended to be used on desktop!
 * [HuskarUI](https://github.com/mengps/HuskarUI) - A Web Ant-Design UI Kits for Qt Quick (QML)
+* [Fluent-Qt](https://github.com/calvinhxx/Fluent-Qt) - MIT-licensed native C++17 Fluent Design component library for Qt Widgets (Qt 5.15+ / 6.2+) with PySide6 bindings, Qt Designer plugin, and WebAssembly support.
 
 ## Templates
 * [qpm-qt-creator-project-template](https://github.com/benlau/qpm-qt-creator-project-template) - Qt Creator Project Templates with qpm.
@@ -358,6 +359,8 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [ScreenCapture](https://github.com/xland/ScreenCapture) - A feature-rich screenshot program.
 * [QVGE](https://github.com/ArsMasiuk/qvge) - Qt Visual Graph Editor.
 * [S.A.K. Utility](https://github.com/RandyNorthrup/S.A.K.-Utility) - Portable Windows toolkit for PC technicians, built with Qt 6 Widgets: profile backup and restore, partition manager, USB image flasher, diagnostics and benchmarks, bulk app installs and a PST/OST viewer.
+* [Ploq](https://github.com/specialith/ploq-app) - Real-time collaboration for MuseScore: several people edit the same score at once. Qt/QML app forked from MuseScore Studio.
+* [Argus](https://github.com/MattChung1110/argus-code-review) - Read-only code review desktop app (PySide6, Qt Quick, Qt Quick 3D) that maps a project's architecture, data flow and database in 2D and 3D (Windows, macOS, Linux).
 
 # Websites
 * [inqlude.org](https://inqlude.org) - Website that list a lot of Qt/QML projects.
