@@ -362,6 +362,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [Tasket++](https://github.com/AmirHammouteneEI/ScheduledPasteAndKeys) - GUI based scheduler and automation tool for PC user actions simulations
 * [ScreenCapture](https://github.com/xland/ScreenCapture) - A feature-rich screenshot program.
 * [QVGE](https://github.com/ArsMasiuk/qvge) - Qt Visual Graph Editor.
+* [Pragma Chess](https://github.com/francescobianco/pragma-chess) - Chess database and analysis app built with Qt 6 Widgets, with an engine that explains its evaluation on the board (Windows, macOS, Linux).
 * [melo](https://github.com/melo-foundation/melo) - A YouTube integrated native desktop music player.
 * [Fernanda](https://github.com/fairybow/Fernanda) - A plain-text writing app for fiction, poetry, and long projects, with Obsidian-style vaults.
 * [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper) - Windows tray app that runs LLM prompts on text selected in any application via a global hotkey.
