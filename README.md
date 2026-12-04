@@ -267,6 +267,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [viewstack.pri](https://github.com/benlau/viewstack.pri) - ViewStack is a wrapper of StackView (QQC2) that provides a stateless interface.
 * [quickcross](https://github.com/benlau/quickcross) - QML Cross Platform Utility Library.
 * [qml-colors](https://gooroo.github.io/qml-colors/) - A library that extends the set of operations with `color` values in QML.
+* [Gaugebox](https://github.com/gaugebox/gaugebox) - Qt 6 replacement for Qt Quick Extras: CircularGauge, Gauge, StatusIndicator and ToggleButton with the Qt 5 API.
 
 ## SDKs
 * [Felgo](https://felgo.com/) - Felgo (previously V-Play Engine) allows easy cross-platform mobile games and apps development for all major platforms including iOS, Android, BlackBerry.
@@ -292,6 +293,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [Rin-UI](https://github.com/RinLit-233-shiroko/Rin-UI) - A Fluent Design-like UI library for Qt Quick (QML)
 * [Muse framework](https://github.com/Advanced-Effects/Muse-Qml-App-Template) - The UI components framework that MuseScore and Audacity use. Intended to be used on desktop!
 * [HuskarUI](https://github.com/mengps/HuskarUI) - A Web Ant-Design UI Kits for Qt Quick (QML)
+* [Fluent-Qt](https://github.com/calvinhxx/Fluent-Qt) - MIT-licensed native C++17 Fluent Design component library for Qt Widgets (Qt 5.15+ / 6.2+) with PySide6 bindings, Qt Designer plugin, and WebAssembly support.
 
 ## Templates
 * [qpm-qt-creator-project-template](https://github.com/benlau/qpm-qt-creator-project-template) - Qt Creator Project Templates with qpm.
@@ -310,6 +312,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 ## Visualization
 * [QuickVtk](https://github.com/qCring/QuickVtk) - A VTK prototyping application based on QtQuick/QML.
 * [quickqanava](http://www.destrat.io/quickqanava/) - C++14 network/graph visualization library ([source](https://github.com/cneben/QuickQanava)).
+* [QAccelPlot](https://github.com/michalgrabarczyk/QAccelPlot) - GPU-accelerated plotting library for QML and Qt 6.
 
 ## Web Frameworks
 * [Cutelyst](https://cutelyst.org/) - Cutelyst is a web framework written in C++11 and Qt, performant and inspired in the Perl Catalyst Web Framework. ([source](https://github.com/cutelyst/cutelyst))
@@ -358,6 +361,9 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [ScreenCapture](https://github.com/xland/ScreenCapture) - A feature-rich screenshot program.
 * [QVGE](https://github.com/ArsMasiuk/qvge) - Qt Visual Graph Editor.
 * [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper) - Windows tray app that runs LLM prompts on text selected in any application via a global hotkey.
+* [AQEMU](https://github.com/chronic8000/aqemu) - Qt GUI for QEMU on Windows and Linux, with native ARM64 WHPX acceleration on Windows on Arm, snapshots and drag-and-drop file copy. Open source (GPLv2); the Microsoft Store build is paid.
+* [Ploq](https://github.com/specialith/ploq-app) - Real-time collaboration for MuseScore: several people edit the same score at once. Qt/QML app forked from MuseScore Studio.
+* [Argus](https://github.com/MattChung1110/argus-code-review) - Read-only code review desktop app (PySide6, Qt Quick, Qt Quick 3D) that maps a project's architecture, data flow and database in 2D and 3D (Windows, macOS, Linux).
 
 # Websites
 * [inqlude.org](https://inqlude.org) - Website that list a lot of Qt/QML projects.
