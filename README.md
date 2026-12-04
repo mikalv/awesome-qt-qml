@@ -78,6 +78,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [ArchiveQt](https://gitlab.com/marcusbritanicus/libarchive-qt) - A simple Qt based archiving solution with libarchive backend
 
 ## Cryptography
+* [KeyDrift](https://keydrift.dev) - Scans deployed HTML and JavaScript for exposed secrets while recognizing public browser credentials that should not be treated as leaks.
 * [Qt Cryptographic Architecture (QCA)](https://github.com/KDE/qca/) - Taking a hint from the similarly-named Java Cryptography Architecture, QCA aims to provide a straightforward and cross-platform crypto API, using Qt datatypes and conventions.
 
 ## Database
@@ -163,6 +164,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 ## Math
 * [biginteger](https://github.com/benlau/biginteger) - QML BigInteger library.
 * [QCustomPlot](https://www.qcustomplot.com/index.php/introduction) - is a Qt C++ widget for plotting and data visualization.
+* [NeoQCP](https://github.com/SciQLop/NeoQCP) - Modernized fork of QCustomPlot for Qt 6: GPU rendering through QRhi, zero-copy plotting of millions of points ([docs](https://neoqcp.readthedocs.io/en/latest/), [live demo](https://sciqlop.github.io/NeoQCP/)).
 
 ## Misc
 * [qmlweb](https://github.com/qmlweb/qmlweb) - A QML engine in a web browser.
@@ -225,7 +227,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [QSourceHighlite](https://github.com/Waqar144/QSourceHighlite) - A lightweight source code/syntax highlighter written in Qt C++.
 * [QmlTreeViewExample](https://github.com/ArtifeksNN/QmlTreeViewExample) - Here is an example of how a tree might look in QML.
 * [QtModelsToolkit](https://github.com/status-im/QtModelsToolkit) - Collection of Qt proxy models and other models-related utilities.
-
+* [QuotaBubble](https://github.com/izzet/quotabubble) - Lightweight floating desktop widget built with PySide6 to track AI coding usage limits and reset countdowns locally with zero telemetry.
 
 ## Multimedia
 * [QtAv](https://github.com/wang-bin/QtAV) - A multimedia playback framework based on Qt and FFmpeg to write a player easily.
@@ -256,6 +258,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [QSsh](https://github.com/lvklabs/QSsh) - SSH and SFTP support for Qt. This project is based on Qt Creator's `libQtcSsh.so`.
 * [qtrest](https://github.com/qtrest/qtrest) - a small and simple REST API client for any Qt/QML application.
 * [QtProtobuf](https://github.com/semlanik/qtprotobuf) - gRPC and Protobuf generator and bindings for Qt framework
+* [dbusqml](https://github.com/alexindigo/dbusqml) - Standalone D-Bus integration for QML, with introspected proxies, reactive properties, asynchronous calls, and exported services.
 
 ## Package Manager
 * [qpm](http://www.qpm.io/) - A package manager for Qt ([source](https://github.com/Cutehacks/qpm)).
@@ -267,6 +270,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [viewstack.pri](https://github.com/benlau/viewstack.pri) - ViewStack is a wrapper of StackView (QQC2) that provides a stateless interface.
 * [quickcross](https://github.com/benlau/quickcross) - QML Cross Platform Utility Library.
 * [qml-colors](https://gooroo.github.io/qml-colors/) - A library that extends the set of operations with `color` values in QML.
+* [Gaugebox](https://github.com/gaugebox/gaugebox) - Qt 6 replacement for Qt Quick Extras: CircularGauge, Gauge, StatusIndicator and ToggleButton with the Qt 5 API.
 
 ## SDKs
 * [Felgo](https://felgo.com/) - Felgo (previously V-Play Engine) allows easy cross-platform mobile games and apps development for all major platforms including iOS, Android, BlackBerry.
@@ -311,6 +315,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 ## Visualization
 * [QuickVtk](https://github.com/qCring/QuickVtk) - A VTK prototyping application based on QtQuick/QML.
 * [quickqanava](http://www.destrat.io/quickqanava/) - C++14 network/graph visualization library ([source](https://github.com/cneben/QuickQanava)).
+* [QAccelPlot](https://github.com/michalgrabarczyk/QAccelPlot) - GPU-accelerated plotting library for QML and Qt 6.
 
 ## Web Frameworks
 * [Cutelyst](https://cutelyst.org/) - Cutelyst is a web framework written in C++11 and Qt, performant and inspired in the Perl Catalyst Web Framework. ([source](https://github.com/cutelyst/cutelyst))
@@ -359,6 +364,11 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [ScreenCapture](https://github.com/xland/ScreenCapture) - A feature-rich screenshot program.
 * [QVGE](https://github.com/ArsMasiuk/qvge) - Qt Visual Graph Editor.
 * [S.A.K. Utility](https://github.com/RandyNorthrup/S.A.K.-Utility) - Portable Windows toolkit for PC technicians, built with Qt 6 Widgets: profile backup and restore, partition manager, USB image flasher, diagnostics and benchmarks, bulk app installs and a PST/OST viewer.
+* [Pragma Chess](https://github.com/francescobianco/pragma-chess) - Chess database and analysis app built with Qt 6 Widgets, with an engine that explains its evaluation on the board (Windows, macOS, Linux).
+* [melo](https://github.com/melo-foundation/melo) - A YouTube integrated native desktop music player.
+* [Fernanda](https://github.com/fairybow/Fernanda) - A plain-text writing app for fiction, poetry, and long projects, with Obsidian-style vaults.
+* [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper) - Windows tray app that runs LLM prompts on text selected in any application via a global hotkey.
+* [AQEMU](https://github.com/chronic8000/aqemu) - Qt GUI for QEMU on Windows and Linux, with native ARM64 WHPX acceleration on Windows on Arm, snapshots and drag-and-drop file copy. Open source (GPLv2); the Microsoft Store build is paid.
 * [Ploq](https://github.com/specialith/ploq-app) - Real-time collaboration for MuseScore: several people edit the same score at once. Qt/QML app forked from MuseScore Studio.
 * [Argus](https://github.com/MattChung1110/argus-code-review) - Read-only code review desktop app (PySide6, Qt Quick, Qt Quick 3D) that maps a project's architecture, data flow and database in 2D and 3D (Windows, macOS, Linux).
 
