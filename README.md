@@ -371,6 +371,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [AQEMU](https://github.com/chronic8000/aqemu) - Qt GUI for QEMU on Windows and Linux, with native ARM64 WHPX acceleration on Windows on Arm, snapshots and drag-and-drop file copy. Open source (GPLv2); the Microsoft Store build is paid.
 * [Ploq](https://github.com/specialith/ploq-app) - Real-time collaboration for MuseScore: several people edit the same score at once. Qt/QML app forked from MuseScore Studio.
 * [Argus](https://github.com/MattChung1110/argus-code-review) - Read-only code review desktop app (PySide6, Qt Quick, Qt Quick 3D) that maps a project's architecture, data flow and database in 2D and 3D (Windows, macOS, Linux).
+* [SpaceMap](https://github.com/Ethan-da-Tech-Wizard/space_map) - Native C++20 and Qt 6 Widgets disk-space explorer with parallel filesystem scanning, directory summaries, and interactive treemap views (Linux, MIT / Apache-2.0).
 
 # Websites
 * [inqlude.org](https://inqlude.org) - Website that list a lot of Qt/QML projects.
