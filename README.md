@@ -362,6 +362,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [SerialTest](https://github.com/wh201906/SerialTest) - Debugging serial port/Bluetooth SPP/BLE/TCP server/TCP client/UDP connections on Windows/Linux/Android.
 * [Tasket++](https://github.com/AmirHammouteneEI/ScheduledPasteAndKeys) - GUI based scheduler and automation tool for PC user actions simulations
 * [ScreenCapture](https://github.com/xland/ScreenCapture) - A feature-rich screenshot program.
+* [Klap](https://github.com/archcorsair/klap) - Qt 6 and QML screen recorder for KDE Plasma Wayland with built-in trimming and MP4 clipboard export.
 * [QVGE](https://github.com/ArsMasiuk/qvge) - Qt Visual Graph Editor.
 * [S.A.K. Utility](https://github.com/RandyNorthrup/S.A.K.-Utility) - Portable Windows toolkit for PC technicians, built with Qt 6 Widgets: profile backup and restore, partition manager, USB image flasher, diagnostics and benchmarks, bulk app installs and a PST/OST viewer.
 * [Pragma Chess](https://github.com/francescobianco/pragma-chess) - Chess database and analysis app built with Qt 6 Widgets, with an engine that explains its evaluation on the board (Windows, macOS, Linux).
