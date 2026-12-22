@@ -187,6 +187,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [SortFilterProxyModel](https://github.com/oKcerG/SortFilterProxyModel) - A nicely exposed QSortFilterProxyModel for QML.
 * [qmlsaver](https://github.com/proDOOMman/qmlsaver) - Screensaver written in Qt4/QML.
 * [QtFreeVirtualKeyboard](https://github.com/githubuser0xFFFF/QtFreeVirtualKeyboard) - A QML based on screen virtual keyboard for embedded QML applications.
+* [KDDockWidgets](https://github.com/KDAB/KDDockWidgets) - Advanced docking system for QtWidgets and QtQuick, by KDAB
 * [Qt-Advanced-Docking-System](https://github.com/mfreiholz/Qt-Advanced-Docking-System) - Advanced Docking System for Qt.
 * [qtermwidget](https://github.com/lxde/qtermwidget) - The terminal widget for QTerminal.
 * [qmltermwidget](https://github.com/lirios/qmltermwidget) - This project is a QML port of qtermwidget.
