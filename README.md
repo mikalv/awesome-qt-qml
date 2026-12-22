@@ -271,6 +271,7 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [quickcross](https://github.com/benlau/quickcross) - QML Cross Platform Utility Library.
 * [qml-colors](https://gooroo.github.io/qml-colors/) - A library that extends the set of operations with `color` values in QML.
 * [Gaugebox](https://github.com/gaugebox/gaugebox) - Qt 6 replacement for Qt Quick Extras: CircularGauge, Gauge, StatusIndicator and ToggleButton with the Qt 5 API.
+* [QmlTui](https://github.com/qmltui/qmltui) - Declarative terminal UI (TUI) framework powered by headless Qt 6 (`Qt6::Core` and `Qt6::Qml` only, no `QtGui` or display server), with C++ and Python (PySide6) model support ([docs](https://qmltui.github.io/), [playground](https://qmltui.github.io/playground.html)).
 
 ## SDKs
 * [Felgo](https://felgo.com/) - Felgo (previously V-Play Engine) allows easy cross-platform mobile games and apps development for all major platforms including iOS, Android, BlackBerry.
