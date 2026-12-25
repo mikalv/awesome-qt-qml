@@ -62,6 +62,11 @@ Pull requests of new projects/apps/libraries are welcome :)
 * [Qml.Net](https://github.com/pauldotknopf/Qml.Net) - Qml.Net is cross-platform integration of Qml/QtQuick for .NET Core/.NET Framework/Mono. It is a binding that brings .NET types into JavaScript with full interoperability.
 * [DOtherside](https://github.com/filcuc/DOtherSide) - C language library for creating bindings for the Qt QML language.
 * [Bindgen](https://github.com/Papierkorb/bindgen/) - Binding and wrapper generator for C++ libraries, focused on Crystal.
+* [dqt](https://github.com/tim-dlang/dqt) - Qt binding for D.
+* [libqt6c](https://github.com/rcalixte/libqt6c) - Qt binding for C with support for Windows / macOS / Linux / FreeBSD.
+* [libqt6zig](https://github.com/rcalixte/libqt6zig) - Qt binding for Zig with support for Windows / macOS / Linux / FreeBSD.
+* [miqt](https://github.com/mappu/miqt) - Qt binding for Go (Golang) with support for Windows / macOS / Linux / Android / iOS / FreeBSD.
+* [nim-seaqt](https://github.com/seaqt/nim-seaqt) - Qt binding for Nim with support for Qt 5 & Qt 6.
 * [qt5.cr](https://github.com/Papierkorb/qt5.cr) - Bindings to Crystal via Bindgen.
 * [PyQt](http://www.riverbankcomputing.com/software/pyqt/) - PyQt is a set of Python v2 and v3 bindings for Qt and runs on all platforms supported by Qt including Windows, MacOS/X and Linux. PyQt5 supports Qt v5.
 * [PySide](http://qt-project.org/wiki/PySide) - The PySide project provides LGPL-licensed Python bindings for the Qt. It also includes complete toolchain for rapidly generating bindings for any Qt-based C++ class hierarchies.
